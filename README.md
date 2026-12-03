@@ -1,5 +1,12 @@
 # Sanskrit Computational Linguistics Tools
 
+> [!WARNING]
+> **Repository history has been rewritten!**
+>
+> If you previously cloned this repository, please delete your existing local clone and perform a fresh clone.
+>
+> **Do not run `git pull` on your existing clone.**
+
 The distribution contains the following tools related to Sanskrit computations developed under the guidance of Amba Kulkarni since 2002.  
 
 1. Morph analyser
